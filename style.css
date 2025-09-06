@@ -1,0 +1,145 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f7f7f7;
+}
+
+header {
+  background: #333;
+  color: #fff;
+  padding: 40px 0;
+  text-align: center;
+}
+
+header h1 {
+  margin-bottom: 10px;
+}
+
+header p {
+  margin: 0;
+  font-size: 1.2em;
+}
+
+nav {
+  background: #222;
+  text-align: center;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  padding: 10px 20px;
+  display: inline-block;
+}
+
+nav a:hover {
+  background: #444;
+}
+
+.container {
+  max-width: 900px;
+  margin: 30px auto;
+  background: #fff;
+  padding: 32px;
+  border-radius: 6px;
+}
+
+.section-title {
+  margin-top: 0;
+}
+
+.about-img {
+  float: left;
+  width: 140px;
+  margin-right: 24px;
+  border-radius: 50%;
+}
+
+.skills-list,
+.projects-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.skills-list li,
+.projects-list li {
+  background: #f0f0f0;
+  padding: 10px 16px;
+  border-radius: 4px;
+}
+
+.projects-list {
+  list-style: none;
+  padding: 0;
+}
+
+.project-card {
+  background: #f9f9f9;
+  border-radius: 6px;
+  padding: 18px;
+  flex: 1 1 280px;
+}
+
+.project-image {
+   width: 400px;      /* Set a fixed width */
+  height: 200px;     /* Set a fixed height */
+  object-fit: cover; /* Crop the image to fill the box without distortion */
+  border-radius: 10px;
+}
+
+.resume-btn {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 10px 18px;
+  background: #333;
+  color: #fff;
+  border-radius: 4px;
+  text-decoration: none;
+}
+
+.contact-info {
+  margin: 15px 0;
+}
+
+footer {
+  text-align: center;
+  color: #888;
+  padding: 20px 0;
+  background: #222;
+}
+
+@media (max-width: 600px) {
+  .about-img {
+    float: none;
+    display: block;
+    margin: 0 auto 16px;
+  }
+}
+.about-center {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.about-img-centered {
+  width: 140px;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-bottom: 12px;
+}
+
+.about-name {
+  margin: 10px 0 14px 0;
+  font-size: 1.5em;
+  font-weight: bold;
+}
+.container p{
+    text-align: justify;
+}
+.project-card img{
+    
+}
